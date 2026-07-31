@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "vanilla_settings_toggle:block/low_fire_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "vanilla_settings_toggle:block/low_fire_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "vanilla_settings_toggle:block/low_soul_fire_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "vanilla_settings_toggle:block/low_soul_fire_1"
+    }
+  ]
+}

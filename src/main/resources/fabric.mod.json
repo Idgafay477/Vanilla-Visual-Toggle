@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla_settings_toggle",
+  "version": "${version}",
+  "name": "Vanilla-Visual-Toggle",
+  "description": "Reversible Clean/PvP profiles and instant Crystal PvP visual controls.",
+  "authors": ["Vanilla-Visual-Toggle contributors"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.vstoggle.VanillaSettingsToggleClient"
+    ],
+    "modmenu": [
+      "dev.vstoggle.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "vanilla_settings_toggle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "=${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": ">=0.141.5+1.21.11"
+  },
+  "suggests": {
+    "modmenu": ">=17.0.0",
+    "appleskin": "*"
+  }
+}

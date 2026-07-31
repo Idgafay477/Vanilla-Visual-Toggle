@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "dev.vstoggle.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractFireBlockMixin",
+    "BlockModelRendererMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientWorldMixin",
+    "FogRendererMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "LightmapTextureManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
